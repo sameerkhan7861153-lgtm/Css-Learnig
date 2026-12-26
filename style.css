@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+  padding: 60px;
+  color: green;
+}
+
+/* p {
+  color: red;
+} */
+
+.lorem {
+    color: blue;
+}
+
+.desc {
+    color:brown;
+    background-color:blueviolet;
+}
+
+#multi {
+    color:chocolate;
+}
+
+.primary {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.secondary {
+    background-color: grey;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+div  p {
+
+    color: chocolate;
+    background-color: cornflowerblue;
+    border: 11px;
+    border-radius: 5px;
+
+}
+
+.primary:hover{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 50px;
+    border-radius: 10px;
+}
+
+div h1{
+    color: aqua;
+    background-color: yellowgreen;
+    margin: 11px;
+    padding: 9px;
+}
+
+.h:hover{
+    color: rgb(red green blue / alpha);
+    background-color: aqua;
+    margin: 0;
+    padding: 1px;
+
+}
+
+.apple:hover{
+
+    color: rgb(red green blue / alpha);
+    background-color: brown;
+    margin: 12px;
+    padding: 2px;
+}
+
+.ball{
+    color: bisque;
+    background-color: blue;
+    margin: 8px;
+    padding: 19px;
+}
+
+.ball:hover{
+
+    color: aqua;
+    background-color: black;
+    margin: 0px;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.sum{
+    color: brown;
+    background-color: antiquewhite;
+    margin: auto;
+    padding: 5px;
+    border-radius: 11px;
+}
+
+.sum1{
+    color: blueviolet;
+    background-color: black;  
+    margin: 11px;
+    padding: 6px;
+    border-radius: 12px;
+}
+
+.bat{
+    
+    color: aqua;
+    
+}
+
+.rat{
+
+    color: brown;
+}
+
+.mat{
+
+    color: chartreuse;
+}
+
+.sat{
+
+    color: chocolate;
+}
+
+.bat:hover {
+
+    color: red;
+
+}
+
+.rat:hover {
+
+    color: aqua;
+}
+
+.sat:hover {
+
+    color: blue;
+}
+
+.mat:hover {
+
+    color: burlywood;
+}
